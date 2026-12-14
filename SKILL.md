@@ -1,6 +1,6 @@
 ---
 name: athflow-wardrobe-styling
-description: Rule-based outfit styling and color-coordination skill blending Athflow, Sporty Minimalism, Clean Fit, and urban Gorpcore. Use when assembling complete daily outfits from a personal wardrobe, scoring color harmony, enforcing style compatibility, balancing weather comfort, or generating flat-lay / try-on styling instructions without relying on expensive LLM calls.
+description: 穿搭配色与拼配 Agent Skill（Athflow × 运动极简 × Clean Fit × 城市轻机能）：零大模型规则化每日穿搭、五大色族配色打分、风格混搭防翻车、天气体感适配与试穿/平铺比例规范。Rule-based outfit styling & color-coordination skill blending Athflow, Sporty Minimalism, Clean Fit, and urban Gorpcore.
 ---
 
 # Athflow × Sporty Minimalism × Clean Fit Wardrobe Styling Skill
