@@ -1,10 +1,13 @@
 # Athflow Wardrobe Styling Skill
 
+**English** | [简体中文](./README.zh-CN.md)
+
 A structured, zero-LLM outfit styling and color-coordination **Agent Skill** combining **Athflow**, **Sporty Minimalism**, **Clean Fit**, and **Urban Gorpcore** rules.
 
 ## What's Inside
 
-- [`SKILL.md`](./SKILL.md): Complete styling, color-palette, compatibility, layering, anti-repetition, and flat-lay/try-on proportion rules ready for AI agents or deterministic wardrobe engines.
+- [`SKILL.md`](./SKILL.md): Complete English styling, color-palette, compatibility, layering, anti-repetition, and flat-lay/try-on proportion rules.
+- [`SKILL.zh-CN.md`](./SKILL.zh-CN.md): 中文完整版穿搭配色与比例规则。
 
 ## Core Highlights
 
